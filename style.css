@@ -674,8 +674,8 @@ body.one-piece-active #musicBoxAryan{display:none!important;visibility:hidden!im
 .island-six   {left:50.0%;top:88.0%}  /* Aryan */
 .island-four  {left:36.6%;top:68.6%}  /* Banglore */
 .island-five  {left:12.0%;top:33.0%}  /* Mumbai */
-.island-seven {left:80.3%;top:51.6%}  /* Mussoorie */
-.island-eight {left:36.6%;top:13.0%}  /* Future */
+.island-seven {left:36.6%;top:13.0%}  /* Future: left of Ankita, on the heart's left lobe */
+.island-eight {left:22.0%;top:13.0%}  /* Mussoorie: between Mumbai and Future */
 
 .memory-island{
     position:absolute;margin:0!important;padding:0!important;z-index:3;width:150px;
