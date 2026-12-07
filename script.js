@@ -4630,9 +4630,8 @@ if (
 
     // Islands in the order the route passes through them
     // Islands in route order, with their angle (degrees) around the heart
-const RING   = ["ankita", "codm", "videocall", "Mussoorie", "Mysore", "aryanAbout", "Bengaluru", "Mumbai", "future"];
-const RING_T = [0,        45,     80,          112,         135,       180,          225,         270,      315];
-
+const RING   = ["ankita", "codm", "videocall", "Mysore", "aryanAbout", "Bengaluru", "Mumbai", "Mussoorie", "future"];
+const RING_T = [0,        45,     80,          135,       180,          225,         270,      292,         315];
 function heartPoint(deg) {
     const t = deg * Math.PI / 180;
     const x = 50 + 38 * Math.pow(Math.sin(t), 3);
