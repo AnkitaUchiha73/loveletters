@@ -669,12 +669,13 @@ body.one-piece-active #musicBoxAryan{display:none!important;visibility:hidden!im
 /* Island positions (heart-shaped layout) */
 .island-zero  {left:50.0%;top:30.3%}  /* Ankita */
 .island-one   {left:63.4%;top:13.0%}  /* CODM */
-.island-two   {left:88.0%;top:33.0%}  /* Video Calls */
+.island-two   {left:86.3%;top:24.6%}  /* Video Calls (nudged up) */
 .island-three {left:63.4%;top:68.6%}  /* Mysore */
 .island-six   {left:50.0%;top:88.0%}  /* Aryan */
 .island-four  {left:36.6%;top:68.6%}  /* Banglore */
 .island-five  {left:12.0%;top:33.0%}  /* Mumbai */
-.island-seven {left:36.6%;top:13.0%}  /* Future */
+.island-seven {left:80.3%;top:51.6%}  /* Mussoorie */
+.island-eight {left:36.6%;top:13.0%}  /* Future */
 
 .memory-island{
     position:absolute;margin:0!important;padding:0!important;z-index:3;width:150px;
