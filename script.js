@@ -3617,7 +3617,7 @@ const islandProps = {
     Bengaluru:   "🌳",
     Mumbai:     "🚤",
     aryanAbout: "🩺",
-    Mussoorie:  "🏔️"
+    Mussoorie:  "🏔️",
     future:     "🔮"
 };
 
