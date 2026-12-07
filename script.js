@@ -3009,6 +3009,31 @@ playOpSong(randomIndex);
     ]
 
 },
+            Mussoorie: {
+
+    icon: "🏔️",
+
+    title: "Mussoorie",
+    showCount: 50,
+    song: "music/TuMilJaaye.mp3",   // swap for the song you want
+
+    text:
+        "Hills wrapped in mist, quiet mornings, and a view that felt even better because it was shared.",
+
+    photos: [
+        "image/Mussoorie/Mussoorie1.jpg",
+        "image/Mussoorie/Mussoorie2.jpg",
+        "image/Mussoorie/Mussoorie3.jpg"
+        // add more as you like
+    ],
+
+    captions: [
+        "Above the clouds 🏔️",
+        "Mist, mountains and us.",
+        "The Queen of the Hills ❤️"
+    ]
+
+},
             future: {
 
                 icon: "🔮",
@@ -3592,6 +3617,7 @@ const islandProps = {
     Bengaluru:   "🌳",
     Mumbai:     "🚤",
     aryanAbout: "🩺",
+    Mussoorie:  "🏔️"
     future:     "🔮"
 };
 
@@ -4603,10 +4629,31 @@ if (
     if (!routeSvg || !routeLine) return;
 
     // Islands in the order the route passes through them
-    const RING = ["ankita", "codm", "videocall", "Mysore", "aryanAbout", "Bengaluru", "Mumbai", "future"];
+    // Islands in route order, with their angle (degrees) around the heart
+const RING   = ["ankita", "codm", "videocall", "Mussoorie", "Mysore", "aryanAbout", "Bengaluru", "Mumbai", "future"];
+const RING_T = [0,        45,     80,          112,         135,       180,          225,         270,      315];
 
-    const pts = routeLine.getAttribute("points").trim().split(/\s+/);   // 25 points, closed loop
-    const PER_EDGE = 3;                                                // points between two islands
+function heartPoint(deg) {
+    const t = deg * Math.PI / 180;
+    const x = 50 + 38 * Math.pow(Math.sin(t), 3);
+    const v = 13 * Math.cos(t) - 5 * Math.cos(2 * t) - 2 * Math.cos(3 * t) - Math.cos(4 * t);
+    const y = 30.3 + 2.6227 * (5 - v);
+    return x.toFixed(1) + "," + y.toFixed(1);
+}
+
+// points between island k and the next one
+const edgePts = RING.map((_, k) => {
+    const from = RING_T[k];
+    let to = RING_T[(k + 1) % RING.length];
+    if (to <= from) to += 360;
+    const n = Math.max(2, Math.round((to - from) / 7));
+    const out = [];
+    for (let s = 0; s <= n; s++) out.push(heartPoint(from + (to - from) * s / n));
+    return out;
+});
+
+// the faint ghost heart now follows the same points
+routeLine.setAttribute("points", edgePts.flat().join(" "));                                               // points between two islands
 
     const NS = "http://www.w3.org/2000/svg";
     const defs = document.createElementNS(NS, "defs");
@@ -4617,7 +4664,7 @@ if (
     // one masked, dashed polyline per edge of the heart
     const edges = RING.map((_, k) => {
 
-        const slice = pts.slice(k * PER_EDGE, k * PER_EDGE + PER_EDGE + 1);
+        const slice = edgePts[k];
 
         const mask = document.createElementNS(NS, "mask");
         mask.setAttribute("id", "routeMask" + k);
