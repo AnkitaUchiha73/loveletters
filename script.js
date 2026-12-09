@@ -2770,7 +2770,7 @@ playOpSong(randomIndex);
         
     ],
 
-    captions: [
+    photoCaptions: [
     "image/ankita/Ankita1.jpg": "Just her, being her 🌸",
     "image/ankita/Ankita2.jpg": "A little piece of Ankita.",
     "image/ankita/Ankita3.jpg": "The one who wrote it all ❤️"
@@ -2802,7 +2802,7 @@ playOpSong(randomIndex);
     "image/Codm/Codm10.jpg"
                 ],
 
-                captions: [
+                photoCaptions: [
             "image/Codm/Codm1.jpg": "The beginning of our adventure 🎮",
     "image/Codm/Codm2.jpg": "Two players. One story.",
     "image/Codm/Codm3.jpg": "And somehow, we found each other ❤️"
@@ -2835,7 +2835,7 @@ playOpSong(randomIndex);
     "image/Videocall/Videocall10.jpg"
                 ],
 
-                captions: [
+                photoCaptions: [
                     "image/Videocall/Videocall1.jpg": "Hours that never felt long 📞",
     "image/Videocall/Videocall2.jpg": "Your face became my favourite notification.",
     "image/Videocall/Videocall3.jpg": "A little closer, every call ❤️"
@@ -2883,7 +2883,7 @@ playOpSong(randomIndex);
     "image/Mysore/Mysore25.jpg"
                 ],
 
-                captions: [
+                photoCaptions: [
 "image/Mysore/Mysore1.jpg": "A place became a memory.",
     "image/Mysore/Mysore2.jpg": "One more adventure together ✨",
     "image/Mysore/Mysore3.jpg": "Mysore, but make it ours ❤️"
@@ -2918,7 +2918,7 @@ playOpSong(randomIndex);
     "image/Bengaluru/Bengaluru10.jpg"
                 ],
 
-                captions: [
+               photoCaptions: [
                 "image/Bengaluru/Bengaluru1.jpg": "Another stop on our Grand Line.",
     "image/Bengaluru/Bengaluru2.jpg": "Another memory with you.",
     "image/Bengaluru/Bengaluru3.jpg": "Another chapter of us ❤️"
@@ -2951,7 +2951,7 @@ playOpSong(randomIndex);
     "image/Mumbai/Mumbai10.jpg"
                 ],
 
-                captions: [
+                photoCaptions: [
                     "image/Mumbai/Mumbai1.jpg": "Mumbai nights 🌊",
     "image/Mumbai/Mumbai2.jpg": "Our little adventure in the city.",
     "image/Mumbai/Mumbai3.jpg": "A memory worth keeping forever ❤️"
@@ -3000,7 +3000,7 @@ playOpSong(randomIndex);
         
     ],
 
-    captions: [
+    photoCaptions: [
         "image/Aryan/Aryan1.jpg": "Just him, being him ⚓",
     "image/Aryan/Aryan2.jpg": "A little piece of Aryan.",
     "image/Aryan/Aryan3.jpg": "The one who stayed ❤️"
@@ -3025,7 +3025,7 @@ playOpSong(randomIndex);
         // add more as you like
     ],
 
-    captions: [
+   photoCaptions: [
     "image/Mussoorie/Mussoorie1.jpg": "Above the clouds 🏔️",
     "image/Mussoorie/Mussoorie2.jpg": "Mist, mountains and us.",
     "image/Mussoorie/Mussoorie3.jpg": "The Queen of the Hills ❤️"
@@ -3049,7 +3049,7 @@ playOpSong(randomIndex);
         "image/Kiss/Kiss2.jpg": "Your caption for photo 2",
         "image/Kiss/Kiss3.jpg": "Your caption for photo 3 ❤️"
     }
-}
+},
             future: {
 
                 icon: "🔮",
@@ -3069,7 +3069,7 @@ playOpSong(randomIndex);
     
                 ],
 
-                captions: [
+                photoCaptions: [
                     "image/Future/Future1.jpeg": "The one where we get our happily ever after.",
     "image/Future/Future2.jpeg": "Having her in our arms.",
     "image/Future/Future3.jpeg": "One more addition to our family."
