@@ -379,11 +379,11 @@ button:hover{transform:scale(1.08);background:#b81f6b}
     display:none;position:fixed;inset:0;width:100vw;height:100vh;height:100dvh;
     z-index:10000;overflow-x:hidden;overflow-y:auto;overscroll-behavior:contain;isolation:isolate;
     color:var(--op-white);
-    background:linear-gradient(rgba(2,48,88,.24),rgba(1,27,58,.40)),url("images/sunny.png") center center/cover no-repeat;
+    background:linear-gradient(rgba(2,48,88,.24),rgba(1,27,58,.40)),url("image/sunny.png") center center/cover no-repeat;
 }
 .one-piece-page::before{
     content:"";position:fixed;inset:0;z-index:-3;
-    background:linear-gradient(to bottom,rgba(0,55,105,.04),rgba(0,31,75,.24)),url("images/sunny.png") center center/cover no-repeat;
+    background:linear-gradient(to bottom,rgba(0,55,105,.04),rgba(0,31,75,.24)),url("image/sunny.png") center center/cover no-repeat;
     transform:translateZ(0);
 }
 .one-piece-page::after{
