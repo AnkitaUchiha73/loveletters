@@ -2771,9 +2771,9 @@ playOpSong(randomIndex);
     ],
 
     captions: [
-        "Just her, being her 🌸",
-        "A little piece of Ankita.",
-        "The one who wrote it all ❤️"
+    "image/ankita/Ankita1.jpg": "Just her, being her 🌸",
+    "image/ankita/Ankita2.jpg": "A little piece of Ankita.",
+    "image/ankita/Ankita3.jpg": "The one who wrote it all ❤️"
     ]
 
 },
@@ -2803,9 +2803,9 @@ playOpSong(randomIndex);
                 ],
 
                 captions: [
-                    "The beginning of our adventure 🎮",
-                    "Two players. One story.",
-                    "And somehow, we found each other ❤️"
+            "image/Codm/Codm1.jpg": "The beginning of our adventure 🎮",
+    "image/Codm/Codm2.jpg": "Two players. One story.",
+    "image/Codm/Codm3.jpg": "And somehow, we found each other ❤️"
                 ]
 
             },
@@ -2836,9 +2836,9 @@ playOpSong(randomIndex);
                 ],
 
                 captions: [
-                    "Hours that never felt long 📞",
-                    "Your face became my favourite notification.",
-                    "A little closer, every call ❤️"
+                    "image/Videocall/Videocall1.jpg": "Hours that never felt long 📞",
+    "image/Videocall/Videocall2.jpg": "Your face became my favourite notification.",
+    "image/Videocall/Videocall3.jpg": "A little closer, every call ❤️"
                 ]
 
             },
@@ -2884,9 +2884,9 @@ playOpSong(randomIndex);
                 ],
 
                 captions: [
-                    "A place became a memory.",
-                    "One more adventure together ✨",
-                    "Mysore, but make it ours ❤️"
+"image/Mysore/Mysore1.jpg": "A place became a memory.",
+    "image/Mysore/Mysore2.jpg": "One more adventure together ✨",
+    "image/Mysore/Mysore3.jpg": "Mysore, but make it ours ❤️"
                 ]
 
             },
@@ -2919,9 +2919,9 @@ playOpSong(randomIndex);
                 ],
 
                 captions: [
-                    "Another stop on our Grand Line.",
-                    "Another memory with you.",
-                    "Another chapter of us ❤️"
+                "image/Bengaluru/Bengaluru1.jpg": "Another stop on our Grand Line.",
+    "image/Bengaluru/Bengaluru2.jpg": "Another memory with you.",
+    "image/Bengaluru/Bengaluru3.jpg": "Another chapter of us ❤️"
                 ]
 
             },
@@ -2930,8 +2930,6 @@ playOpSong(randomIndex);
             Mumbai: {
 
                 icon: "🌊",
-
-            
 
                 title: "Mumbai",
                 showCount: 50,
@@ -2954,9 +2952,9 @@ playOpSong(randomIndex);
                 ],
 
                 captions: [
-                    "Mumbai nights 🌊",
-                    "Our little adventure in the city.",
-                    "A memory worth keeping forever ❤️"
+                    "image/Mumbai/Mumbai1.jpg": "Mumbai nights 🌊",
+    "image/Mumbai/Mumbai2.jpg": "Our little adventure in the city.",
+    "image/Mumbai/Mumbai3.jpg": "A memory worth keeping forever ❤️"
                 ]
 
             },
@@ -3003,9 +3001,9 @@ playOpSong(randomIndex);
     ],
 
     captions: [
-        "Just him, being him ⚓",
-        "A little piece of Aryan.",
-        "The one who stayed ❤️"
+        "image/Aryan/Aryan1.jpg": "Just him, being him ⚓",
+    "image/Aryan/Aryan2.jpg": "A little piece of Aryan.",
+    "image/Aryan/Aryan3.jpg": "The one who stayed ❤️"
     ]
 
 },
@@ -3028,12 +3026,30 @@ playOpSong(randomIndex);
     ],
 
     captions: [
-        "Above the clouds 🏔️",
-        "Mist, mountains and us.",
-        "The Queen of the Hills ❤️"
+    "image/Mussoorie/Mussoorie1.jpg": "Above the clouds 🏔️",
+    "image/Mussoorie/Mussoorie2.jpg": "Mist, mountains and us.",
+    "image/Mussoorie/Mussoorie3.jpg": "The Queen of the Hills ❤️"
+
     ]
 
 },
+            kiss: {
+    icon: "💋",
+    title: "Kiss Island",
+    showCount: 50,
+    song: "music/Kiss.mp3",   // swap for your song
+    text: "Some moments don't need words. This island belongs to every kiss, from the first one onward.",
+    photos: [
+        "image/Kiss/Kiss1.jpg",
+        "image/Kiss/Kiss2.jpg",
+        "image/Kiss/Kiss3.jpg"
+    ],
+    photoCaptions: {
+        "image/Kiss/Kiss1.jpg": "Your caption for photo 1 💋",
+        "image/Kiss/Kiss2.jpg": "Your caption for photo 2",
+        "image/Kiss/Kiss3.jpg": "Your caption for photo 3 ❤️"
+    }
+}
             future: {
 
                 icon: "🔮",
@@ -3054,9 +3070,9 @@ playOpSong(randomIndex);
                 ],
 
                 captions: [
-                    "The one where we get our happily ever after.",
-                    "Having her in our arms.",
-                    "One more addition to our family."
+                    "image/Future/Future1.jpeg": "The one where we get our happily ever after.",
+    "image/Future/Future2.jpeg": "Having her in our arms.",
+    "image/Future/Future3.jpeg": "One more addition to our family."
                 ]
 
             }
@@ -3357,18 +3373,9 @@ function stopIslandSong() {
 
 
             if (memoryPhotoCaption) {
-
-                const captions =
-                    currentMemory.captions ||
-                    [];
-
-
-                memoryPhotoCaption.textContent =
-                    captions[
-                        currentPhotoIndex
-                    ] || "";
-
-            }
+    const byPhoto = currentMemory.photoCaptions || {};
+    memoryPhotoCaption.textContent = byPhoto[photo] || "";
+}
 
 
             if (memoryPhotoCounter) {
@@ -4630,8 +4637,8 @@ if (
 
     // Islands in the order the route passes through them
     // Islands in route order, with their angle (degrees) around the heart
-const RING   = ["ankita", "codm", "videocall", "Mysore", "aryanAbout", "Bengaluru", "Mumbai", "Mussoorie", "future"];
-const RING_T = [0,        45,     80,          135,       180,          225,         270,      292,         315];
+const RING   = ["ankita", "codm", "videocall", "kiss", "Mysore", "aryanAbout", "Bengaluru", "Mumbai", "Mussoorie", "future"];
+const RING_T = [0,        45,     80,          108,    135,       180,          225,         270,      292,         315];
 function heartPoint(deg) {
     const t = deg * Math.PI / 180;
     const x = 50 + 38 * Math.pow(Math.sin(t), 3);
