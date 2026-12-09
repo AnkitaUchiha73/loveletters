@@ -3037,7 +3037,7 @@ playOpSong(randomIndex);
     icon: "💋",
     title: "Kiss Island",
     showCount: 50,
-    song: "music/Kiss.mp3",   // swap for your song
+    song: "music/LabonKo.mp3",   // swap for your song
     text: "Some moments don't need words. This island belongs to every kiss, from the first one onward.",
     photos: [
         "image/Kiss/Kiss1.jpg",
