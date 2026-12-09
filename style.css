@@ -667,16 +667,16 @@ body.one-piece-active #musicBoxAryan{display:none!important;visibility:hidden!im
 .map-route polyline{animation:routeFlow 12s linear infinite}
 
 /* Island positions (heart-shaped layout) */
-.island-zero  {left:50.0%;top:30.3%}  /* Ankita */
+.island-zero  {left:50.0%;top:30.3%}  /* Ankita (top dip) */
 .island-one   {left:63.4%;top:13.0%}  /* CODM */
-.island-two   {left:86.3%;top:24.6%}  /* Video Calls (nudged up) */
+.island-two   {left:85.5%;top:23.0%}  /* Video Calls */
+.island-nine  {left:81.5%;top:50.0%}  /* Kiss */
 .island-three {left:63.4%;top:68.6%}  /* Mysore */
-.island-six   {left:50.0%;top:88.0%}  /* Aryan */
-.island-four  {left:36.6%;top:68.6%}  /* Banglore */
-.island-five  {left:12.0%;top:33.0%}  /* Mumbai */
-.island-seven {left:36.6%;top:13.0%}  /* Future: left of Ankita, on the heart's left lobe */
-.island-eight {left:22.0%;top:13.0%}  /* Mussoorie: between Mumbai and Future */
-.island-nine  {left:80.3%;top:51.6%}  /* Kiss */
+.island-six   {left:50.0%;top:88.0%}  /* Aryan (bottom point) */
+.island-four  {left:36.6%;top:68.6%}  /* Bengaluru */
+.island-five  {left:18.5%;top:50.0%}  /* Mumbai */
+.island-eight {left:14.5%;top:23.0%}  /* Mussoorie */
+.island-seven {left:36.6%;top:13.0%}  /* Future */
 
 .memory-island{
     position:absolute;margin:0!important;padding:0!important;z-index:3;width:150px;
@@ -750,9 +750,9 @@ body.one-piece-active #musicBoxAryan{display:none!important;visibility:hidden!im
     margin:-.5em 0 0 -.5em;opacity:.85;filter:drop-shadow(0 4px 4px rgba(0,0,0,.3));
 }
 .map-deco.sea-monster{font-size:clamp(60px,9vw,110px)}
-.monster-1{left:8%;top:12%;animation:shipBob 3.6s ease-in-out infinite}
+.monster-1{left:8%;top:72%;animation:shipBob 3.6s ease-in-out infinite}
 .monster-2{left:88%;top:84%;animation:shipBob 4.4s ease-in-out infinite reverse}
-.monster-3{right:8%;top:12%;animation:shipBob 3.2s ease-in-out infinite}
+.monster-3{left:93%;top:62%;animation:shipBob 3.2s ease-in-out infinite}
 
 /* Ship + wake */
 .map-ship{
